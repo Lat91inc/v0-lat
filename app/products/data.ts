@@ -55,19 +55,6 @@ export const products: Product[] = [
     phoneImage: "/products/img/talksite-m-site.jpg",
   },
   {
-    slug: "treal",
-    name: "TREAL",
-    catch: "オフライン購買を促進する\n消費者リサーチ",
-    summary:
-      "メーカーやブランドが、消費者に店頭で商品を買ってもらうキャンペーンを行うためのプラットフォームです。オフラインのPOSを動かしながら、消費者の生の声・UGC投稿の獲得に繋げます。",
-    description:
-      "TREALは、メーカーやブランドのためのオフライン購買促進プラットフォームです。消費者に店頭で対象の商品を買ってもらい、レシートで購入を確かめたうえで、アンケートの回答やSNSへの投稿を集めます。",
-    genres: ["販促キャンペーン", "消費者リサーチ"],
-    features: ["店頭購買促進", "購入者アンケート", "UGC獲得"],
-    phoneImage: "/products/img/treal-m-fv.jpg",
-    phoneImage2: "/products/img/treal-m-list.jpg",
-  },
-  {
     slug: "maneku-ai",
     name: "Maneku AI",
     catch: "店舗集客\n次の一手にもう迷わない",
