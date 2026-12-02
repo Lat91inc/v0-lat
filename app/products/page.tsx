@@ -8,7 +8,7 @@ import { products } from "./data"
 import "./products.css"
 
 const description =
-  "株式会社Lat91が開発・提供するプロダクトの一覧。店舗のSNS配信を自動化するBaramaki AI、Instagramから商圏の見込み客リストを作るInsta Lead AI、AIでサイトを生成するTalksite AI、店頭での購買を促進するTREAL、店舗の集客でやることを優先度の順に並べるManeku AI。"
+  "株式会社Lat91が開発・提供するプロダクトの一覧。店舗のSNS配信を自動化するBaramaki AI、Instagramから商圏の見込み客リストを作るInsta Lead AI、AIでサイトを生成するTalksite AI、店舗の集客でやることを優先度の順に並べるManeku AI。"
 
 export const metadata = createPageMetadata({ title: "プロダクト", description, path: "/products" })
 
@@ -36,7 +36,7 @@ export default function ProductsPage() {
             プロダクト
           </h1>
           <p className="text-[15px] text-neutral-500 leading-[2] max-w-[520px] [word-break:auto-phrase]">
-            店舗集客・SNS発信・Web制作・販促キャンペーンまで。
+            店舗集客・SNS発信・Web制作まで。
             <br />
             専門知識がなくても、現場の担当者がAIで回せるプロダクトです。
           </p>

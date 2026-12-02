@@ -233,7 +233,7 @@
 /* 一覧のカードではモック画像だけ .pp を使う＝背景はカード側の色を見せる */
 .pp:not(main) { background: transparent; }
 
-/* スマホ専用プロダクト（TREAL）＝ブラウザ枠の代わりにスマホ2台を並べる */
+/* スマホ専用プロダクト＝ブラウザ枠の代わりにスマホ2台を並べる */
 .pp .hero-visual.hv-phones { display: flex; justify-content: center; align-items: flex-start; gap: 6%; padding: 24px 0 56px; }
 .pp .hv-ph { position: relative; z-index: 1; width: 37%; border: 8px solid var(--ink); border-radius: 13% / 6%; overflow: hidden; background: var(--ink);
     box-shadow: 0 50px 100px -30px rgba(0,0,0,.35), 0 20px 40px -20px rgba(0,0,0,.2); }

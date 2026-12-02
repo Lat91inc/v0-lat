@@ -19,6 +19,12 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        // 掲載をやめたプロダクトの個別ページ（2026-12-02）。外のリンクや検索から来た人を一覧へ
+        source: "/products/treal",
+        destination: "/products",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [{ type: "host", value: "lat91.co.jp" }],
         destination: "https://www.lat91.co.jp/:path*",
