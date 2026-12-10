@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Instrument_Sans, Noto_Sans_JP, Space_Mono } from 'next/font/google'
+import Script from 'next/script'
 import { JsonLd } from '@/components/json-ld'
 import {
   COMPANY_NAME,
@@ -13,7 +14,10 @@ import {
 } from '@/lib/seo'
 import './globals.css'
 
-const siteTitle = `${COMPANY_NAME} | AIエージェント・DX推進パートナー`
+// Google アナリティクス 4（プロパティ Lat91_HP）。測定 ID は公開してよい値。
+const GA_MEASUREMENT_ID = 'G-L1DFXK8FHB'
+
+const siteTitle =`${COMPANY_NAME} | AIエージェント・DX推進パートナー`
 
 const instrumentSans = Instrument_Sans({
   subsets: ['latin'],
@@ -128,6 +132,16 @@ export default function RootLayout({
       <body className={`${instrumentSans.variable} ${notoSansJP.variable} ${spaceMono.variable} font-sans antialiased`}>
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
         {children}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_MEASUREMENT_ID}');`}
+        </Script>
       </body>
     </html>
   )
